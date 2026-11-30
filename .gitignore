@@ -1,0 +1,5 @@
+# ユーザー固有の移動ルール設定
+rules.csv
+
+# 実行ログファイル
+move_history.log
